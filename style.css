@@ -1,0 +1,61 @@
+.menu{
+    width: 100%;
+    height: auto;
+    text-align:center ;
+
+    font-family: Roboto, sans-serif, arial;
+span{
+
+    color: #F9A825;
+}
+}
+.container{
+
+width: 100%;
+height: auto;
+display: flex;
+justify-content:center ;
+gap: 20px;
+flex-wrap: wrap;
+margin-top: 20px;
+
+
+}
+.box{
+width: 243px;
+height: 470px;
+border: 1px solid #F9A825;
+ border-radius: 12px;
+img{
+    width: 100%;
+    height: 280px;
+    padding-top: 10px;
+}
+div{
+    text-align: center;
+    h2{
+        font-family: Roboto, sans-serif, arial;
+        font-size: 1.1rem;
+    }
+    p{
+        color: red;
+        font-size: 1.8rem;
+        font-weight: bold;
+                font-family: Roboto, sans-serif, arial;
+
+        span{
+            font-size: 1rem;
+            text-decoration: line-through ;
+            color: black;
+        }
+       
+    }
+    button{
+        padding: 10px 40px;
+        border-radius: 12px;
+        border: none;
+        background-color: #F9A825;
+        color: white;
+    }
+}
+}
